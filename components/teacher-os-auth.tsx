@@ -69,8 +69,8 @@ export default function MadarAuth({ signup = false }: { signup?: boolean }) {
           Teacher<span>OS</span>
         </Link>
 
-        <p className="marketing-eyebrow">{signup ? 'ابدأ مجانًا' : 'مرحبًا بعودتك'}</p>
-        <h2>{signup ? 'ابدأ تنظيم حصصك' : 'مرحبًا بعودتك 👋'}</h2>
+        {/* <p className="marketing-eyebrow">{signup ? 'ابدأ مجانًا' : 'مرحبًا بعودتك'}</p> */}
+        <h2>{signup ? 'ابدأ تنظيم حصصك' : 'مرحبًا بعودتك'}</h2>
         <p className="auth-description">
           {signup
             ? 'أنشئ حسابك وابدأ في ترتيب يومك.'
